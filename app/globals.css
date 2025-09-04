@@ -24,3 +24,16 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.gradient-bg {
+  background: linear-gradient(90deg, 
+    #f5da54, 
+    #704815, 
+    #faca00, 
+    #ffd72e, 
+    #c98126, 
+    #927800, 
+    #f7ee13
+  );
+}
+
